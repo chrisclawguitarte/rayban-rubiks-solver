@@ -1,0 +1,19 @@
+{
+  "name": "rayban-rubiks-solver",
+  "version": "1.0.0",
+  "description": "A fixed 600x600 Rubik's Cube solver web app for Meta Ray-Ban Display glasses.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "check": "node scripts/check.js",
+    "favicon": "node scripts/make-favicon.js"
+  },
+  "keywords": [
+    "meta-ray-ban-display",
+    "rubiks-cube",
+    "kociemba",
+    "github-pages"
+  ],
+  "author": "Chris Guitarte",
+  "license": "UNLICENSED"
+}

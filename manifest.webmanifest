@@ -1,0 +1,17 @@
+{
+  "name": "Ray-Ban Cube Solver",
+  "short_name": "Cube Solver",
+  "description": "A 600x600 Rubik's Cube solver for Meta Ray-Ban Display glasses.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    }
+  ]
+}
